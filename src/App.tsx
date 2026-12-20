@@ -50,7 +50,7 @@ const firebaseConfig = {
   projectId: "libertare-sonhos",
   storageBucket: "libertare-sonhos.firebasestorage.app",
   messagingSenderId: "131946450785",
-  appId: "1:131946450785:web:a580c5d359d1f78ece3f20"
+  appId: "process.env.REACT_APP_FIREBASE_API_KEY"
 };
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
