@@ -57,7 +57,8 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 
-const appId = typeof __app_id !== "undefined" ? __app_id : "libertare-sonhos";
+const appId = "libertare-sonhos";
+
 
 // --- System Prompt (Maria Cristina Dellacqua / Freud & Jung / Neurociência & Psicanálise) ---
 const SYSTEM_PROMPT = `Você é Maria Cristina Dellacqua, mentora da **Mentoria Libertare**, especialista em Psicanálise (Sigmund Freud), Psicologia Analítica (Carl Gustav Jung) e Neurociências Aplicadas.
