@@ -484,12 +484,14 @@ export default function App() {
     setSegments((prev) => [
       ...prev,
       {
-        id: crypto.randomUUID(),
+        id: (crypto as any).randomUUID(),
+
         text: trimmed,
         createdAt: new Date().toISOString(),
         source: "texto",
       },
-    ]);
+    ] as any);
+
     setManualText("");
   };
 
