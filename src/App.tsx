@@ -316,7 +316,8 @@ export default function App() {
       }
     };
     if (!auth) {
-      setUser({ uid: "teste-local", email: "teste@libertare.com" });
+      setUser({ uid: "teste-local", email: "teste@libertare.com" } as any);
+
       setAuthReady(true);
       return;
     }
