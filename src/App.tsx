@@ -116,8 +116,10 @@ function MarkdownView({ content }: { content: any }) {
 
   if (!content) return null;
   const lines = content.split("\n");
-  const elements = [];
-  let inCodeBlock = false;
+  const elements: any[] = [];
+
+  let codeBuffer: any[] = [];
+
   let codeBuffer = [];
 
   const renderInline = (text) => {
