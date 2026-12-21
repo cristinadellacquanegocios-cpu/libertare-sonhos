@@ -495,10 +495,11 @@ export default function App() {
     setManualText("");
   };
 
-  const updateSegmentText = (id, newText) => {
-  setSegments((prev) =>
-    prev.map((s) => (s.id === id ? { ...s, text: newText } : s))
+  const updateSegmentText = (id: any, newText: any) => {
+  setSegments((prev: any) =>
+    prev.map((s: any) => (s.id === id ? { ...s, text: newText } : s))
   );
+
 
   };
 
