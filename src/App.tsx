@@ -549,7 +549,8 @@ export default function App() {
       ? [
           ...segments,
           {
-            id: crypto.randomUUID(),
+            id: (crypto as any).randomUUID(),
+
             text: pendingManual,
             createdAt: new Date().toISOString(),
             source: "texto",
