@@ -375,7 +375,8 @@ export default function App() {
         (a: any, b: any) => new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime()
 
         );
-        setDreams(list);
+        setDreams(list as any);
+
       },
       (error) => console.error("Dreams snapshot error:", error)
     );
