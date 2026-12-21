@@ -452,7 +452,8 @@ export default function App() {
   const stopRecordingAndSaveSegment = () => {
     if (recognitionRef.current) {
       try {
-        recognitionRef.current.stop();
+        (recognitionRef.current as any).stop();
+
       } catch {}
     }
     setIsRecording(false);
