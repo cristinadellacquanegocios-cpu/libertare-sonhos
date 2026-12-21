@@ -496,9 +496,10 @@ export default function App() {
   };
 
   const updateSegmentText = (id, newText) => {
-    setSegments((prev) =>
-      prev.map((s) => (s.id === id ? { ...s, text: newText } : s))
-    );
+  setSegments((prev) =>
+    prev.map((s) => (s.id === id ? { ...s, text: newText } : s))
+  );
+
   };
 
   const removeSegment = (id) => {
