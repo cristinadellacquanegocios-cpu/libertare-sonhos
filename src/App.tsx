@@ -117,6 +117,12 @@ function MarkdownView({ content }: { content: any }) {
   if (!content) return null;
   const lines = content.split("\n");
   const elements: any[] = [];
+let inCodeBlock = false;
+let codeBuffer: any[] = [];
+
+const renderInline = (text: any) => {
+  const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g);
+  return parts.map((part: any, i: any) => {
 
   const renderInline = (text) => {
     const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g);
