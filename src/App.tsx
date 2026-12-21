@@ -266,7 +266,8 @@ function formatDate(isoString: any) {
 // --- Main Application ---
 export default function App() {
   // Auth state
-  const [user, setUser] = useState(null);
+ const [user, setUser] = useState<any>(null);
+
   const [authReady, setAuthReady] = useState(false);
   const [authMode, setAuthMode] = useState("login"); // 'login' | 'signup'
   const [email, setEmail] = useState("");
