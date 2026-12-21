@@ -218,7 +218,8 @@ const renderInline = (text: any) => {
 }
 
 // --- Helper: Gemini API Call with Exponential Backoff ---
-async function callGeminiWithRetry(payload, maxRetries = 3) {
+async function callGeminiWithRetry(payload: any, maxRetries = 3) {
+
   const apiKey = process.env.REACT_APP_GEMINI_API_KEY;
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
 
