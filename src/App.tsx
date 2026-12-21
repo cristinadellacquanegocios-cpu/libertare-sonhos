@@ -466,10 +466,10 @@ export default function App() {
           text: textToSave,
           createdAt: new Date().toISOString(),
                 source: "audio",
-  } as any,
-]);
+  },).
+] as any);
 }
-setLiveTranscript("");
+
 
     setLiveTranscript("");
     finalTranscriptRef.current = "";
