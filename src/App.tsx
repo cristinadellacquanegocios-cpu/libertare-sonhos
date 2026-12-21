@@ -124,9 +124,7 @@ const renderInline = (text: any) => {
   const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g);
   return parts.map((part: any, i: any) => {
 
-  const renderInline = (text) => {
-    const parts = text.split(/(\*\*.*?\*\*|\*.*?\*)/g);
-    return parts.map((part, i) => {
+ 
       if (part.startsWith("**") && part.endsWith("**")) {
         return (
           <strong key={i} className="font-semibold text-[#F7F4EE]">
