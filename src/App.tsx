@@ -391,7 +391,8 @@ export default function App() {
   const startRecording = () => {
     setSpeechError("");
     const SpeechRecognition =
-      window.SpeechRecognition || window.webkitSpeechRecognition;
+     (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+
 
     if (!SpeechRecognition) {
       setSpeechError(
