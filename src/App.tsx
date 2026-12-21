@@ -118,7 +118,7 @@ function MarkdownView({ content }: { content: any }) {
   const lines = content.split("\n");
   const elements: any[] = [];
 
-  let codeBuffer: any[] = [];
+  
 
   let codeBuffer = [];
 
