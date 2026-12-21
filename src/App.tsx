@@ -465,12 +465,12 @@ export default function App() {
           id: crypto.randomUUID(),
           text: textToSave,
           createdAt: new Date().toISOString(),
-            source: "audio",
-} as any,
+                source: "audio",
+  } as any,
 ]);
+}
+setLiveTranscript("");
 
-      ]);
-    }
     setLiveTranscript("");
     finalTranscriptRef.current = "";
   };
