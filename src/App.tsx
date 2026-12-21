@@ -465,8 +465,10 @@ export default function App() {
           id: crypto.randomUUID(),
           text: textToSave,
           createdAt: new Date().toISOString(),
-          source: "audio",
-        },
+            source: "audio",
+} as any,
+]);
+
       ]);
     }
     setLiveTranscript("");
