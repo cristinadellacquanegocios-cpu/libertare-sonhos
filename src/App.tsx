@@ -503,9 +503,10 @@ export default function App() {
 
   };
 
-  const removeSegment = (id) => {
-    setSegments((prev) => prev.filter((s) => s.id !== id));
-  };
+  const removeSegment = (id: any) => {
+  setSegments((prev: any) => prev.filter((s: any) => s.id !== id));
+};
+
 
   // --- Save Dossier ---
   const handleSaveDossier = async (e) => {
