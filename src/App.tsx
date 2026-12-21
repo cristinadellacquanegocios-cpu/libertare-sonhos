@@ -409,7 +409,8 @@ export default function App() {
       finalTranscriptRef.current = "";
       setLiveTranscript("");
 
-      recognition.onresult = (event) => {
+     recognition.onresult = (event: any) => {
+
         let interim = "";
         for (let i = event.resultIndex; i < event.results.length; i++) {
           const transcript = event.results[i][0].transcript;
