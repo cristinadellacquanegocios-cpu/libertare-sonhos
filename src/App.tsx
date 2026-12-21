@@ -247,6 +247,7 @@ async function callGeminiWithRetry(payload: any, maxRetries = 3) {
 
 // --- Helper: Format Date ---
 function formatDate(isoString) {
+
   if (!isoString) return "";
   try {
     return new Intl.DateTimeFormat("pt-BR", {
