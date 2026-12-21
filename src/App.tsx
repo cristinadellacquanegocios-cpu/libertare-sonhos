@@ -423,7 +423,8 @@ export default function App() {
         setLiveTranscript((finalTranscriptRef.current + interim).trim());
       };
 
-      recognition.onerror = (event) => {
+      recognition.onerror = (event: any) => {
+
         if (event.error === "not-allowed") {
           setSpeechError(
             "Permissão de microfone negada. Autorize o acesso ao microfone no navegador."
