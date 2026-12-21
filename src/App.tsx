@@ -143,7 +143,8 @@ const renderInline = (text: any) => {
     });
   };
 
-  lines.forEach((line, idx) => {
+  lines.forEach((line: any, idx: any) => {
+
     if (line.trim().startsWith("```")) {
       if (inCodeBlock) {
         elements.push(
