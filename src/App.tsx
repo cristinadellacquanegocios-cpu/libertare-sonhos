@@ -425,6 +425,7 @@ export default function App() {
 
       recognition.onerror = (event: any) => {
 
+
         if (event.error === "not-allowed") {
           setSpeechError(
             "Permissão de microfone negada. Autorize o acesso ao microfone no navegador."
