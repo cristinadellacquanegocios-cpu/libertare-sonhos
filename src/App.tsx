@@ -509,7 +509,8 @@ export default function App() {
 
 
   // --- Save Dossier ---
-  const handleSaveDossier = async (e) => {
+  const handleSaveDossier = async (e: any) => {
+
     if (e) e.preventDefault();
     if (!user) return;
     setDossierSaving(true);
