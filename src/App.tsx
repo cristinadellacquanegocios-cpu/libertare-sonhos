@@ -462,7 +462,8 @@ export default function App() {
       setSegments((prev) => [
         ...prev,
         {
-          id: crypto.randomUUID(),
+          id: (crypto as any).randomUUID(),
+
           text: textToSave,
           createdAt: new Date().toISOString(),
                 source: "audio",
