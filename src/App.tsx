@@ -246,7 +246,8 @@ async function callGeminiWithRetry(payload: any, maxRetries = 3) {
 }
 
 // --- Helper: Format Date ---
-function formatDate(isoString) {
+function formatDate(isoString: any) {
+
 
   if (!isoString) return "";
   try {
