@@ -112,7 +112,8 @@ const EMPTY_DOSSIER = {
 };
 
 // --- Helper: Simple Markdown Renderer for Analyses ---
-function MarkdownView({ content }) {
+function MarkdownView({ content }: { content: any }) {
+
   if (!content) return null;
   const lines = content.split("\n");
   const elements = [];
