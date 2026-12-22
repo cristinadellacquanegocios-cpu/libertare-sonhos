@@ -687,7 +687,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
     setTimeout(() => setCopiedId(null), 2500);
   };
 
-  const handleExportTxt = (dream) => {
+  const handleExportTxt = (dream: any) => {
+
     const fullText = `LIBERTARE SONHOS — ${dream.title}\nData: ${formatDate(
       dream.createdAt
     )}\n\nRELATO:\n${dream.narrative}\n\nPERCEPÇÃO INICIAL:\n${
