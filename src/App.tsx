@@ -306,6 +306,15 @@ const [deleteConfirmId, setDeleteConfirmId] = useState<any>(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [analysisError, setAnalysisError] = useState("");
   const [latestAnalysis, setLatestAnalysis] = useState<any>(null);
+const handlePhotoChange = (e: any) => {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onloadend = () => {
+    setDossier((prev: any) => ({ ...prev, photo: reader.result }));
+  };
+  reader.readAsDataURL(file);
+};
 
 
   // --- 1. One-time Auth Init & Listener ---
