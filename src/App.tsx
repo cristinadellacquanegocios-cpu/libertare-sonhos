@@ -655,13 +655,15 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
           user.uid,
           "dreams"
         );
-        const docRef = await addDoc(dreamsRef, newDreamRecord);
-         (d: any) =>
-
+          const docRef = await addDoc(dreamsRef, newDreamRecord);
+  setLatestAnalysis({ id: docRef.id, ...newDreamRecord } as any);
   setExpandedDreamId(docRef.id as any);
 } else {
-  setLatestAnalysis({ id: (crypto as any).randomUUID(), ...newDreamRecord } as any);
+  const localId = (crypto as any).randomUUID();
+  setLatestAnalysis({ id: localId, ...newDreamRecord } as any);
+  setExpandedDreamId(localId);
 }
+
 
 
       // Reset composer
@@ -669,6 +671,9 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
       setManualText("");
       setPerception("");
       setDreamTitle("");
+      setActiveTab("diary");
+window.scrollTo({ top: 0, behavior: "smooth" });
+
     } catch (err) {
       console.error("Analysis error:", err);
       setAnalysisError(
