@@ -477,7 +477,7 @@ export default function App() {
     setLiveTranscript("");
     (d: any, i: any) =>
 
-  };
+
 
   const addManualSegment = () => {
     const trimmed = manualText.trim();
