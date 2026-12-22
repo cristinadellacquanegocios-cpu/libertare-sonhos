@@ -813,17 +813,26 @@ window.scrollTo({ top: 0, behavior: "smooth" });
 
           <div className="flex items-center gap-2 sm:gap-3">
             {dossier.nome && (
-              <span className="hidden rounded-full border border-[#C9A24B]/30 bg-[#162B4D] px-3 py-1 text-xs text-[#E0C172] sm:inline-block">
-                Olá, {dossier.nome.split(" ")[0]}
-              </span>
-            )}
-            <button
-              onClick={() => setActiveTab("dossie")}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-[#C9A24B]/30 bg-[#162B4D] text-[#E0C172] transition hover:border-[#C9A24B] hover:bg-[#1E375F]"
-              title="Meu Dossiê"
-            >
-              <User className="h-4 w-4" />
-            </button>
+  <span className="rounded-full border border-[#C9A24B]/30 bg-[#162B4D] px-3 py-1 text-xs text-[#E0C172]">
+    Olá, {dossier.nome.split(" ")[0]}
+  </span>
+)}
+<button
+  onClick={() => setActiveTab("dossie")}
+  className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#C9A24B]/30 bg-[#162B4D] text-[#E0C172] transition hover:border-[#C9A24B]"
+  title="Meu Dossiê"
+>
+  {(dossier as any)?.photo ? (
+    <img
+      src={(dossier as any).photo}
+      alt="Foto"
+      className="h-full w-full object-cover"
+    />
+  ) : (
+    <User className="h-4 w-4" />
+  )}
+</button>
+
           </div>
         </div>
 
