@@ -284,11 +284,12 @@ export default function App() {
   const [dossierSavedToast, setDossierSavedToast] = useState(false);
 
   // Dreams History state
-  const [dreams, setDreams] = useState([]);
-  const [searchQuery, setSearchQuery] = useState("");
-  const [expandedDreamId, setExpandedDreamId] = useState(null);
-  const [copiedId, setCopiedId] = useState(null);
-  const [deleteConfirmId, setDeleteConfirmId] = useState(null);
+  const [dreams, setDreams] = useState<any[]>([]);
+const [searchQuery, setSearchQuery] = useState("");
+const [expandedDreamId, setExpandedDreamId] = useState<any>(null);
+const [copiedId, setCopiedId] = useState<any>(null);
+const [deleteConfirmId, setDeleteConfirmId] = useState<any>(null);
+
 
   // New Dream Composer state (Multi-audio / multi-part)
   const [segments, setSegments] = useState([]); // [{ id, text, createdAt, source: 'audio'|'texto' }]
@@ -304,7 +305,8 @@ export default function App() {
   // Analysis state
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [analysisError, setAnalysisError] = useState("");
-  const [latestAnalysis, setLatestAnalysis] = useState(null);
+  const [latestAnalysis, setLatestAnalysis] = useState<any>(null);
+
 
   // --- 1. One-time Auth Init & Listener ---
   useEffect(() => {
