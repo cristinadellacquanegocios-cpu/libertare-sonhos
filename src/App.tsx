@@ -985,7 +985,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
                       Trechos gravados no relato atual ({segments.length})
                     </span>
                   </div>
-                  {segments.map((seg, idx) => (
+                  {segments.map((seg: any, idx: any) => (
+
                     <div
                       key={seg.id}
                       className="rounded-xl border border-[#C9A24B]/25 bg-[#0F1E36] p-3.5"
