@@ -577,7 +577,8 @@ const addManualSegment = () => {
     const recentHistory = dreams
       .slice(0, 3)
       .map(
-        (d, i) =>
+        (d: any, i: any) =>
+
           `Sonho anterior ${i + 1} (${formatDate(d.createdAt)} - "${
             d.title
           }"): ${d.narrative?.slice(0, 300)}...`
