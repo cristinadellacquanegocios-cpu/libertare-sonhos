@@ -474,15 +474,16 @@ export default function App() {
 }
 
 
-    setLiveTranscript("");
-    (d: any, i: any) =>
+      setLiveTranscript("");
+  finalTranscriptRef.current = "";
+};
 
+const addManualSegment = () => {
 
-
-  const addManualSegment = () => {
     const trimmed = manualText.trim();
     if (!trimmed) return;
-    setSegments((prev) => [
+   setSegments((prev: any) => [
+
       ...prev,
       {
         id: (crypto as any).randomUUID(),
