@@ -1355,6 +1355,36 @@ window.scrollTo({ top: 0, behavior: "smooth" });
                   />
                 </div>
               </div>
+<div className="mt-4 flex flex-col items-center gap-3 rounded-xl border border-[#C9A24B]/20 bg-[#0F1E36]/60 p-4 sm:flex-row">
+  <label className="relative flex h-20 w-20 cursor-pointer items-center justify-center overflow-hidden rounded-full border-2 border-dashed border-[#C9A24B]/60 bg-[#0F1E36] text-center transition hover:border-[#C9A24B]">
+    {(dossier as any)?.photo ? (
+      <img
+        src={(dossier as any).photo}
+        alt="Foto de perfil"
+        className="h-full w-full object-cover"
+      />
+    ) : (
+      <span className="px-2 text-[10px] text-[#E0C172]">
+        Escolher foto
+      </span>
+    )}
+    <input
+      type="file"
+      accept="image/*"
+      onChange={handlePhotoChange}
+      className="hidden"
+    />
+  </label>
+
+  <div className="text-center sm:text-left">
+    <p className="text-sm font-medium text-[#F7F4EE]">
+      {dossier?.nome || "Seu nome"}
+    </p>
+    <p className="text-xs text-[#F7F4EE]/60">
+      Clique no círculo ao lado para enviar ou trocar sua foto.
+    </p>
+  </div>
+</div>
 
               <div className="mt-4 space-y-4">
                 {[
