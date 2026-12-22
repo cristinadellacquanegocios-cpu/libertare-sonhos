@@ -835,7 +835,6 @@ window.scrollTo({ top: 0, behavior: "smooth" });
 </div>
 </div>
 
-        </div>
 
         {/* Navigation Tabs */}
         <nav className="mx-auto flex max-w-5xl gap-1 px-4 pb-0 sm:gap-2 sm:px-6">
