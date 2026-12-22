@@ -677,7 +677,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
   };
 
   // --- Copy / Export / Delete Dream ---
-  const handleCopyAnalysis = (dream) => {
+  const handleCopyAnalysis = (dream: any) => {
+
     const fullText = `LIBERTARE SONHOS — ${dream.title}\nData: ${formatDate(
       dream.createdAt
     )}\n\nRELATO:\n${dream.narrative}\n\nINTERPRETAÇÃO:\n${dream.analysis}`;
