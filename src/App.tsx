@@ -1382,7 +1382,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
                     </label>
                     <textarea
                       rows={2}
-                      value={dossier[key]}
+                      value={(dossier as any)[key]}
+
                       onChange={(e) =>
                         setDossier({ ...dossier, [key]: e.target.value })
                       }
