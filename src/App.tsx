@@ -833,6 +833,15 @@ window.scrollTo({ top: 0, behavior: "smooth" });
   )}
 </button>
 
+      src={(dossier as any).photo}
+      alt="Foto"
+      className="h-full w-full object-cover"
+    />
+  ) : (
+    <User className="h-4 w-4" />
+  )}
+</button>
+
           </div>
         </div>
 
