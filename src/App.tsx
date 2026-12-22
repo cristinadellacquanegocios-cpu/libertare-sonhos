@@ -714,7 +714,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
         doc(db, "artifacts", appId, "users", user.uid, "dreams", dreamId)
       );
       setDeleteConfirmId(null);
-      if (latestAnalysis?.id === dreamId) setLatestAnalysis(null);
+      if ((latestAnalysis as any)?.id === dreamId) setLatestAnalysis(null);
+
     } catch (err) {
       console.error("Delete dream error:", err);
     }
