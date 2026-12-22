@@ -755,7 +755,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
     const q = searchQuery.trim().toLowerCase();
     if (!q) return dreams;
     return dreams.filter(
-      (d) =>
+      (d: any) =>
+
         d.title?.toLowerCase().includes(q) ||
         d.narrative?.toLowerCase().includes(q) ||
         d.analysis?.toLowerCase().includes(q) ||
