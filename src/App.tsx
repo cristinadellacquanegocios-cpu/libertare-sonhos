@@ -654,7 +654,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
           "dreams"
         );
         const docRef = await addDoc(dreamsRef, newDreamRecord);
-         setLatestAnalysis({ id: docRef.id, ...newDreamRecord } as any);
+         (d: any) =>
+
   setExpandedDreamId(docRef.id as any);
 } else {
   setLatestAnalysis({ id: (crypto as any).randomUUID(), ...newDreamRecord } as any);
