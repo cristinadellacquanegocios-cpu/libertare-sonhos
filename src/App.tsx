@@ -705,7 +705,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
     URL.revokeObjectURL(url);
   };
 
-  const handleDeleteDream = async (dreamId) => {
+  const handleDeleteDream = async (dreamId: any) => {
+
     if (!user || !db) return;
 
     try {
