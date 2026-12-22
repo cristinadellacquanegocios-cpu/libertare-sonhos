@@ -722,7 +722,8 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
   };
 
   // --- Optional Email/Password Auth Handler ---
-  const handleEmailAuth = async (e) => {
+  const handleEmailAuth = async (e: any) => {
+
     e.preventDefault();
     setAuthError("");
     setAuthLoading(true);
