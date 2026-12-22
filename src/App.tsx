@@ -680,7 +680,7 @@ Por favor, faça a interpretação completa seguindo exatamente a estrutura clí
       setManualText("");
       setPerception("");
       setDreamTitle("");
-      setActiveTab("diary");
+      setActiveTab("diario");
 window.scrollTo({ top: 0, behavior: "smooth" });
 
     } catch (err) {
