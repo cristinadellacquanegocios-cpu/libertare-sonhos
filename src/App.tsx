@@ -309,12 +309,41 @@ const [deleteConfirmId, setDeleteConfirmId] = useState<any>(null);
 const handlePhotoChange = (e: any) => {
   const file = e.target.files?.[0];
   if (!file) return;
+
   const reader = new FileReader();
-  reader.onloadend = () => {
-    setDossier((prev: any) => ({ ...prev, photo: reader.result }));
+  reader.onload = (event) => {
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement("canvas");
+      const maxSize = 300;
+      let width = img.width;
+      let height = img.height;
+
+      if (width > height) {
+        if (width > maxSize) {
+          height = Math.round((height * maxSize) / width);
+          width = maxSize;
+        }
+      } else {
+        if (height > maxSize) {
+          width = Math.round((width * maxSize) / height);
+          height = maxSize;
+        }
+      }
+
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext("2d");
+      ctx?.drawImage(img, 0, 0, width, height);
+
+      const compressedBase64 = canvas.toDataURL("image/jpeg", 0.75);
+      setDossier((prev: any) => ({ ...prev, photo: compressedBase64 }));
+    };
+    img.src = event.target?.result as string;
   };
   reader.readAsDataURL(file);
 };
+
 
 
   // --- 1. One-time Auth Init & Listener ---
