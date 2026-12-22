@@ -475,7 +475,8 @@ export default function App() {
 
 
     setLiveTranscript("");
-    finalTranscriptRef.current = "";
+    (d: any, i: any) =>
+
   };
 
   const addManualSegment = () => {
