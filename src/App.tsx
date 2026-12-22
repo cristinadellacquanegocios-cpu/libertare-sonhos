@@ -812,7 +812,7 @@ window.scrollTo({ top: 0, behavior: "smooth" });
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3">
-            {dossier.nome && (
+  {dossier.nome && (
   <span className="rounded-full border border-[#C9A24B]/30 bg-[#162B4D] px-3 py-1 text-xs text-[#E0C172]">
     Olá, {dossier.nome.split(" ")[0]}
   </span>
@@ -832,17 +832,9 @@ window.scrollTo({ top: 0, behavior: "smooth" });
     <User className="h-4 w-4" />
   )}
 </button>
+</div>
+</div>
 
-      src={(dossier as any).photo}
-      alt="Foto"
-      className="h-full w-full object-cover"
-    />
-  ) : (
-    <User className="h-4 w-4" />
-  )}
-</button>
-
-          </div>
         </div>
 
         {/* Navigation Tabs */}
